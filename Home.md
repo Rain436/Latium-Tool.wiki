@@ -1,6 +1,6 @@
 Welcome to the Latium-Tool wiki!
 
-> Recommended version:
+# Recommended version:
 > 
 > Python 3.11 ~ Latest
 > 
